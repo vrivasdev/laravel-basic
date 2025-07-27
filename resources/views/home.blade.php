@@ -1,3 +1,6 @@
 <x-layout>
-    <h3>Home page</h3>
+    <x-slot:heading>
+        Home page
+    </x-slot:heading>
+    <h3>Hello from Home page</h3>
 </x-layout>
